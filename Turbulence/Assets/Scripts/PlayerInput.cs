@@ -3,10 +3,10 @@ using UnityEngine.InputSystem;
 
 public class PlayerInput : MonoBehaviour
 {
-    Vector2 moveInput;
+    public Vector2 moveInput;
 
     // OnMove is called when player presses WASD/arrow keys/joystick
-    void OnMove(InputValue value)
+    public void OnMove(InputValue value)
     {
         moveInput = value.Get<Vector2>(); // stores input as a Vector2
     }
