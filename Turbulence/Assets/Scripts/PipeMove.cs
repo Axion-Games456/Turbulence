@@ -1,8 +1,8 @@
 using UnityEngine;
 
-public class PipeMove : MonoBehaviour
+public class RockMove : MonoBehaviour
 {
-    [SerializeField] private float pipeSpeed;
+    [SerializeField] private float rockSpeed;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -12,6 +12,6 @@ public class PipeMove : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.Translate(Vector2.left * pipeSpeed * Time.deltaTime);
+        transform.Translate(Vector2.left * rockSpeed * Time.deltaTime);
     }
 }

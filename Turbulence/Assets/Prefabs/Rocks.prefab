@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 1996317132615092297}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.25, y: -5.23, z: 0}
+  m_LocalPosition: {x: -0.39, y: -5.23, z: 0}
   m_LocalScale: {x: 1.5, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -118,7 +118,7 @@ Transform:
   m_GameObject: {fileID: 8460155939500107534}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 1, w: 0}
-  m_LocalPosition: {x: 5.62172, y: 4.26, z: 0}
+  m_LocalPosition: {x: 0, y: 4.26, z: 0}
   m_LocalScale: {x: 1.5, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -196,7 +196,7 @@ GameObject:
   - component: {fileID: -831481445763250947}
   m_Layer: 0
   m_Name: Rocks
-  m_TagString: Untagged
+  m_TagString: rocks
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -230,4 +230,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 28c0e01599ea0f74094397ba5ae701fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeMove
-  pipeSpeed: 0
+  pipeSpeed: 3
