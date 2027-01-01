@@ -6,8 +6,8 @@ public class RockSpawn : MonoBehaviour
 {
     private float spawnTimer;
     [SerializeField] private GameObject rocks;
-    [SerializeField] float spawnInterval;
-
+    [SerializeField] private float spawnInterval;
+ 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -24,6 +24,7 @@ public class RockSpawn : MonoBehaviour
             SpawnRock();
             spawnTimer = 0; // reset the timer
         }
+
     }
 
     public void SpawnRock()

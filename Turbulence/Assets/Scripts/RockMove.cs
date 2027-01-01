@@ -1,17 +1,19 @@
 using UnityEngine;
 
-public class PipeMove : MonoBehaviour
+public class RockMove : MonoBehaviour
 {
-    [SerializeField] private float pipeSpeed;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] private float rockSpeed;
+    [SerializeField] private float deadZone;
 
     // Update is called once per frame
     void Update()
     {
-        transform.Translate(Vector2.left * pipeSpeed * Time.deltaTime);
+        transform.Translate(Vector2.left * rockSpeed * Time.deltaTime);
+
+        // destroy the rocks if they go past the dead zone
+        if (transform.position.x <= deadZone)
+        {
+            Destroy(gameObject);
+        }
     }
 }

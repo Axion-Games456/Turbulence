@@ -193,7 +193,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8486845040057940872}
-  - component: {fileID: -831481445763250947}
+  - component: {fileID: 7501451681440411205}
   m_Layer: 0
   m_Name: Rocks
   m_TagString: rocks
@@ -218,7 +218,7 @@ Transform:
   - {fileID: 5796159669030842057}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &-831481445763250947
+--- !u!114 &7501451681440411205
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -227,7 +227,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 9089433807388717926}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 28c0e01599ea0f74094397ba5ae701fe, type: 3}
+  m_Script: {fileID: 11500000, guid: 0a19ba68150d24d48ae1fef1e6804260, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeMove
-  pipeSpeed: 3
+  rockSpeed: 3
+  deadZone: -10
