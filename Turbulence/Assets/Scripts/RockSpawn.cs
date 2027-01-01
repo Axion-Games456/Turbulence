@@ -1,13 +1,10 @@
-using JetBrains.Annotations;
-using UnityEngine;
-using static UnityEngine.RuleTile.TilingRuleOutput;
-
-public class RockSpawn : MonoBehaviour
+using UnityEngine;public class RockSpawn : MonoBehaviour
 {
     private float spawnTimer;
+
     [SerializeField] private GameObject rocks;
     [SerializeField] private float spawnInterval;
- 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -17,18 +14,17 @@ public class RockSpawn : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        spawnTimer += Time.deltaTime; // make the timer go up in real time
+        spawnTimer += Time.deltaTime;
 
         if (spawnTimer >= spawnInterval)
         {
             SpawnRock();
-            spawnTimer = 0; // reset the timer
+            spawnTimer = 0;
         }
-
     }
 
     public void SpawnRock()
     {
-        Instantiate(rocks,transform.position, transform.rotation); // spawn rocks
+        Instantiate(rocks, transform.position, transform.rotation);
     }
 }
