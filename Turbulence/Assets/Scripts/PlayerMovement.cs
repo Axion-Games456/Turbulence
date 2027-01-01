@@ -7,11 +7,11 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float playerSpeed;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
         rb = GetComponent<Rigidbody2D>(); // find the plane's Rigidbody2D
 
-        playerInput = GameObject.FindGameObjectWithTag("plane").GetComponent<PlayerInput>(); // find the PlayerInput script
+        playerInput = GetComponent<PlayerInput>(); // find the PlayerInput script
     }
 
     // Update is called once per frame
